@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import {
   Heart,
   AlertTriangle,
-  Stethoscope,
   Users,
   Sparkles,
   PhoneCall,
@@ -13,7 +12,6 @@ import {
 } from "lucide-react";
 import {
   BURNOUT_SYMPTOMS,
-  THERAPY_APPROACHES,
   COMMUNITY_GUIDELINES,
   SELF_PRESERVATION_TIPS,
   URGENT_PROTOCOL,
@@ -195,60 +193,6 @@ export default function ForMothers() {
               <p className="text-sm text-ink/80">{item.description}</p>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* 3. Professional Help */}
-      <section className="space-y-5">
-        <div className="flex items-start gap-3">
-          <Stethoscope className="w-6 h-6 text-sage-600 shrink-0 mt-1" />
-          <div className="space-y-2">
-            <h2 className="text-2xl font-bold text-sage-800">
-              Breaking the Silence: Professional Help
-            </h2>
-            <p className="text-ink/80">
-              When the situation feels &ldquo;impossible to change,&rdquo;
-              professional therapy is a functional requirement—not a sign of
-              weakness. Different approaches address different needs on the DMD
-              journey:
-            </p>
-          </div>
-        </div>
-
-        <div className="overflow-x-auto rounded-2xl border border-sage-100 bg-white">
-          <table className="w-full text-left text-sm border-collapse">
-            <thead className="bg-sand/80 text-sage-800">
-              <tr>
-                <th className="p-4 font-semibold w-1/3">
-                  Therapeutic Approach
-                </th>
-                <th className="p-4 font-semibold">
-                  How It Supports DMD Families
-                </th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-sage-100">
-              {THERAPY_APPROACHES.map((row) => (
-                <tr key={row.approach}>
-                  <td className="p-4 font-medium text-sage-800 align-top">
-                    {row.approach}
-                  </td>
-                  <td className="p-4 text-ink/80 align-top">
-                    {row.application}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-
-        <div className="bg-white border border-sage-100 rounded-xl p-5 text-sm text-ink/85">
-          <strong>The medical team as an ally:</strong> Do not wait for your
-          annual clinic visit. If you feel frustrated or at your limit, ask your
-          neurologist or GP for a{" "}
-          <strong>neuropsychological evaluation</strong> right away. A
-          psychologist embedded in a multidisciplinary team bridges the gap
-          between &ldquo;muscle&rdquo; care and &ldquo;brain&rdquo; care.
         </div>
       </section>
 

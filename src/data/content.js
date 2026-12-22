@@ -45,24 +45,6 @@ export const BURNOUT_SYMPTOMS = [
   },
 ];
 
-export const THERAPY_APPROACHES = [
-  {
-    approach: "Cognitive Behavioral Therapy (CBT)",
-    application:
-      "The gold standard for managing anxiety. Helps identify and shift negative thought patterns into more adaptive coping strategies.",
-  },
-  {
-    approach: "Acceptance and Commitment Therapy (ACT)",
-    application:
-      "Especially helpful for \"rigid\" thinking in parents or children. Instead of fighting difficult feelings, ACT focuses on accepting them while committing to actions aligned with your values.",
-  },
-  {
-    approach: "Behavioral Family Therapy",
-    application:
-      "Focuses on \"top-down\" change at home—using consistent environmental routines, rewards, and consequences to manage high-stress meltdowns.",
-  },
-];
-
 export const COMMUNITY_GUIDELINES = {
   dos: [
     "Join groups to exchange practical everyday \"hacks\" and find genuine validation.",

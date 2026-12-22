@@ -122,7 +122,7 @@ export default function Home() {
               Taking care of yourself is the best thing you can do for your child.
             </h2>
             <p className="text-sm text-ink/80">
-              Explore our guide on navigating chronic sorrow, spotting burnout early, exploring therapy options, and asking for practical help.
+              Explore our guide on navigating chronic sorrow, spotting burnout early, self-care, and asking for practical help.
             </p>
           </div>
           <Link
